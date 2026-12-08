@@ -1,6 +1,6 @@
 {
- "xp": 2950,
- "commits": 139,
+ "xp": 2960,
+ "commits": 140,
  "seen": [
   "e2ccc2d67793",
   "e2ccc2d67793",
@@ -140,7 +140,8 @@
   "70a7211b8792",
   "2bef39598740",
   "528a5f9f9d6a",
-  "1cfa11b54d2f"
+  "1cfa11b54d2f",
+  "2295113a6fd1"
  ],
  "days": [
   "2022-01-15",
@@ -189,7 +190,8 @@
   "2026-11-15",
   "2026-11-17",
   "2026-11-28",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-08"
  ],
  "repos": [
   "tensor-sg/flasksummary",
@@ -247,7 +249,7 @@
   "Requirements.txt": 10,
   "Rusty Semicolon": 11,
   "Dropout Mask": 10,
-  "Stale Cache": 11,
+  "Stale Cache": 12,
   "Learning Rate Scheduler": 13,
   "Batch Normalizer": 6,
   "Type Hint Charm": 2,
@@ -264,7 +266,7 @@
   "JavaScript": 14,
   "Python": 33,
   "PHP": 1,
-  "Jupyter Notebook": 61
+  "Jupyter Notebook": 62
  },
  "badges": {
   "first_blood": "2022-01-15",
@@ -297,21 +299,11 @@
  },
  "rarity_count": {
   "Uncommon": 39,
-  "Common": 74,
+  "Common": 75,
   "Rare": 23,
   "Epic": 3
  },
  "drops": [
-  {
-   "item": "Attention Head",
-   "rarity": "Rare",
-   "reason": "feat, focused size, clean subject",
-   "lucky": false,
-   "xp": 40,
-   "perks": [],
-   "repo": "tensor-sg",
-   "msg": "feat: add commit grind card v2"
-  },
   {
    "item": "Requirements.txt",
    "rarity": "Common",
@@ -351,6 +343,16 @@
    "perks": [],
    "repo": "torch-agentic-scripts",
    "msg": "Created using Colab"
+  },
+  {
+   "item": "Stale Cache",
+   "rarity": "Common",
+   "reason": "clean subject",
+   "lucky": false,
+   "xp": 10,
+   "perks": [],
+   "repo": "torch-agentic-scripts",
+   "msg": "feat:income tabular model"
   }
  ],
  "lang_cache": {
@@ -399,7 +401,7 @@
   "tensor-sg/ride-fare-precision-prediction-feed-forward-network": null,
   "lore-sg/torch-agentic-scripts": "Jupyter Notebook"
  },
- "streak": 0,
+ "streak": 1,
  "best_streak": 4,
  "freezes": 0,
  "equipped": {
